@@ -1,0 +1,12 @@
+-- Jalankan HANYA kalau tabelmu sudah ada (dibuat dari desain lama). Untuk XAMPP (MariaDB).
+USE db_peminjaman_fasilitas;
+ALTER TABLE peminjam
+  ADD COLUMN IF NOT EXISTS kelas VARCHAR(50) NOT NULL DEFAULT '',
+  ADD COLUMN IF NOT EXISTS password_hash VARCHAR(255) NULL;
+ALTER TABLE fasilitas
+  ADD COLUMN IF NOT EXISTS kode VARCHAR(20) NOT NULL DEFAULT '',
+  ADD COLUMN IF NOT EXISTS deskripsi VARCHAR(500) NOT NULL DEFAULT '',
+  ADD COLUMN IF NOT EXISTS satuan VARCHAR(20) NOT NULL DEFAULT 'unit',
+  ADD COLUMN IF NOT EXISTS jam_operasional VARCHAR(30) NOT NULL DEFAULT '07.00-15.00';
+ALTER TABLE pengajuan
+  ADD COLUMN IF NOT EXISTS guru_pendamping VARCHAR(100) NOT NULL DEFAULT '';
