@@ -1,7 +1,7 @@
 # SARANA - Peminjaman Fasilitas Sekolah
 
 Dua peran dalam satu aplikasi:
-- Siswa: login dengan email sekolah (Dashboard, Fasilitas, Detail, Ajukan peminjaman, Peminjaman saya, Batalkan pengajuan).
+- Siswa: login mengunakan email sekolah (Dashboard, Fasilitas, Detail, Ajukan peminjaman, Peminjaman saya, Batalkan pengajuan).
 - Petugas sarpras: login dengan username, kelola semua data (tambah, ubah, hapus) dan setujui atau tolak pengajuan.
 
 ## Pasang di XAMPP
