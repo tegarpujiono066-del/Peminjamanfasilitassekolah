@@ -2,7 +2,7 @@
 
 Dua peran dalam satu aplikasi:
 - Siswa: login mengunakan email sekolah (Dashboard, Fasilitas, Detail, Ajukan peminjaman, Peminjaman saya, Batalkan pengajuan).
-- Petugas sarpras: login dengan username, kelola semua data (tambah, ubah, hapus) dan setujui atau tolak pengajuan.
+- Petugas sarpras: login dengan username, mengelola semua data (tambah, ubah, hapus) dan menyetujui atau menolak pengajuan.
 
 ## Pasang di XAMPP
 1. Pindahkan folder `sarana` ke `C:\xampp\htdocs\`. Start Apache dan MySQL di XAMPP.
