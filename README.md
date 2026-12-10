@@ -1,8 +1,8 @@
 # SARANA - Peminjaman Fasilitas Sekolah
 
 Dua peran dalam satu aplikasi:
-- Siswa: login mengunakan email sekolah (Dashboard, Fasilitas, Detail, Ajukan peminjaman, Peminjaman saya, Batalkan pengajuan).
-- Petugas sarpras: login dengan username, mengelola semua data (tambah, ubah, hapus) dan menyetujui atau menolak pengajuan.
+- Siswa: login memakai email dari sekolah (Dashboard, Fasilitas, Detail, Ajukan peminjaman, Peminjaman saya, Batalkan pengajuan).
+- Petugas sarpras: login menggunakan username, mengelola semua data (tambah, ubah, hapus) dan menyetujui atau menolak pengajuan.
 
 ## Pasang di XAMPP
 1. Pindahkan folder `sarana` ke `C:\xampp\htdocs\`. Start Apache dan MySQL di XAMPP.
@@ -20,7 +20,7 @@ Ubah `api/config.php` (host, port, nama database, user, sandi). File itu dipakai
 ## Kalau login masih ditolak
 - Buka `pasang.php` lagi (kalau sudah terhapus, salin lagi dari zip). Bagian "Tes login" menunjukkan akun mana yang gagal. Setiap dibuka, sandi akun contoh di-reset.
 - Pesan "Struktur database belum lengkap" atau "Database belum dibuat" artinya `pasang.php` belum dijalankan.
-- Pesan "Koneksi database gagal" artinya MySQL belum di-Start, atau isi `api/config.php` tidak sesuai.
+- Pesan "Koneksi database gagal" artinya MySQL belum di-Start, atau isi 1q`api/config.php` tidak sesuai.
 - Buka lewat `http://localhost/sarana/`, jangan klik dua kali `index.html`.
 
 ## Cara manual (alternatif)
